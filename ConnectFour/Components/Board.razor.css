@@ -1,0 +1,75 @@
+
+/* BOARD */
+div.board {
+    margin-top: 1em;
+    width: 30em;
+    height: 24em;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--board-bg);
+    position: relative;
+}
+
+/* CELLS (holes) */
+span.container {
+    width: 4em;
+    height: 4em;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.container span {
+    width: 3.5em;
+    height: 3.5em;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+}
+
+/* PIECES */
+.player1, .player2 {
+    width: 3.5em;
+    height: 3.5em;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 10;
+
+
+    transition: transform 0.4s ease, left 0.2s ease;
+}
+
+/* COLORS */
+.player1 { background-color: red; }
+.player2 { background-color: blue; }
+
+/* COLUMN POSITIONING */
+.col0 { left: 0.90em; }
+.col1 { left: 5.15em; }
+.col2 { left: 9.40em; }
+.col3 { left: 13.78em; }
+.col4 { left: 18.07em; }
+.col5 { left: 22.27em; }
+.col6 { left: 26.47em; }
+
+/* DROP POSITIONING (uses transform, not top) */
+.drop1 { transform: translateY(0em); }
+.drop2 { transform: translateY(4em); }
+.drop3 { transform: translateY(8em); }
+.drop4 { transform: translateY(12em); }
+.drop5 { transform: translateY(16em); }
+.drop6 { transform: translateY(20em); }
+
+/* NAV */
+nav {
+    width: 30em;
+    display: flex;
+    margin-left: 10px;
+}
+
+nav span {
+    width: 4em;
+    text-align: center;
+    cursor: pointer;
+    font-size: 1.5em;
+}
